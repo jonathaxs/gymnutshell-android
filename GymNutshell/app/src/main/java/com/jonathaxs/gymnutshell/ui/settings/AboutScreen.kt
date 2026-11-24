@@ -82,7 +82,7 @@ fun AboutScreen(
         }.getOrNull() ?: "-"
     }
 
-    // Easter egg: 5 toques no ícone do app dentro de 2 s reabrem o Welcome
+    // Easter egg: 10 toques no ícone do app (no máximo 2 s entre eles) reabrem o Welcome
     var tapCount by remember { mutableIntStateOf(0) }
     var lastTapTime by remember { mutableLongStateOf(0L) }
 
@@ -102,7 +102,7 @@ fun AboutScreen(
         lastTapTime = now
         tapCount += 1
 
-        if (tapCount >= 5) {
+        if (tapCount >= 10) {
             tapCount = 0
             lastTapTime = 0L
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
