@@ -25,6 +25,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
@@ -60,7 +61,7 @@ import com.jonathaxs.gymnutshell.ui.welcome.RoundStepButton
 
 /**
  * Tela de Aparência — porte de ColorSettingsView (iOS):
- * card "Modo" (Dispositivo, Claro, Escuro), grade com as 8 cores de destaque e, embaixo, a prévia ao vivo.
+ * card "Modo" (Dispositivo, Claro, Escuro) e card com a grade das 8 cores de destaque e, embaixo, a prévia ao vivo.
  */
 @Composable
 fun ColorSettingsScreen(
@@ -115,7 +116,7 @@ fun ColorSettingsScreen(
                     }
                 }
 
-                // 2. Grade de cores de destaque
+                // 2. Grade de cores de destaque com a prévia ao vivo no mesmo cartão, logo abaixo (como no iOS)
                 Column(
                     modifier = Modifier.fillMaxWidth(),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
@@ -139,24 +140,28 @@ fun ColorSettingsScreen(
                                 onSelect = viewModel::setAccent,
                             )
                         }
-                    }
-                }
 
-                // 2. Prévia ao vivo da cor (embaixo da grade, como no iOS)
-                Column(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    Text(
-                        text = stringResource(R.string.settings_color_preview),
-                        style = MaterialTheme.typography.titleSmall,
-                        fontWeight = FontWeight.SemiBold,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(start = GroupInset + 20.dp, end = GroupInset),
-                    )
+                        HorizontalDivider(
+                            modifier = Modifier.padding(horizontal = 18.dp),
+                            color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f),
+                        )
 
-                    GroupCard {
-                        ColorLivePreview(color = animatedColor)
+                        // Prévia ao vivo: puramente visual, fora do TalkBack (como no iOS)
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(18.dp)
+                                .clearAndSetSemantics {},
+                            verticalArrangement = Arrangement.spacedBy(14.dp),
+                        ) {
+                            Text(
+                                text = stringResource(R.string.settings_color_preview),
+                                style = MaterialTheme.typography.labelLarge,
+                                fontWeight = FontWeight.SemiBold,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                            ColorLivePreview(color = animatedColor)
+                        }
                     }
                 }
 
@@ -170,9 +175,7 @@ fun ColorSettingsScreen(
 @Composable
 private fun ColorLivePreview(color: Color) {
     Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(18.dp),
+        modifier = Modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(18.dp),
     ) {
         // Linha superior: 62% + Água e 2 botões de categoria (sem anel: as cores do anel são fixas)

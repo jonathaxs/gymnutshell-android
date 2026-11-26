@@ -490,7 +490,7 @@
 
     <!-- Navegação 2.0 (Batch L2) -->
     <string name="common_close">Fechar</string>
-    <string name="today_history">Registros</string>
+    <string name="today_history">Histórico</string>
 
     <!-- Today 2.0 (Parte 1) -->
     <string name="today_hero_caption_start">Rastreie alguma meta para começar</string>

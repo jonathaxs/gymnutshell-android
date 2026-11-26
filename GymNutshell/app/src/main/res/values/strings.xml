@@ -497,7 +497,7 @@
 
     <!-- Navegação 2.0 (Batch L2) -->
     <string name="common_close">Close</string>
-    <string name="today_history">Records</string>
+    <string name="today_history">History</string>
 
     <!-- Today 2.0 (Parte 1) -->
     <string name="today_hero_caption_start">Track a goal to get started</string>

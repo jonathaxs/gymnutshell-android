@@ -398,7 +398,7 @@
     <string name="widget_bg_preview">预览</string>
     <string name="widget_bg_pick_color">选择颜色</string>
     <string name="common_close">关闭</string>
-    <string name="today_history">记录</string>
+    <string name="today_history">历史记录</string>
     <string name="today_hero_caption_start">记录一个目标以开启今天</string>
     <string name="today_hero_caption_next_level">距离下一等级还差 %1$d%%</string>
     <string name="today_hero_caption_max">已达成今日最高成就！</string>

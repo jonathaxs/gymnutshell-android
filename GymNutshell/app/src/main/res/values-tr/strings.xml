@@ -400,7 +400,7 @@
     <string name="widget_bg_preview">Önizleme</string>
     <string name="widget_bg_pick_color">Bir renk seç</string>
     <string name="common_close">Kapat</string>
-    <string name="today_history">Kayıtlar</string>
+    <string name="today_history">Geçmiş</string>
     <string name="today_hero_caption_start">Başlamak için bir hedefi takip et</string>
     <string name="today_hero_caption_next_level">Sonraki seviye için %%%1$d kaldı</string>
     <string name="today_hero_caption_max">Günün en yüksek başarısı!</string>

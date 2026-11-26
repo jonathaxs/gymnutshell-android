@@ -400,7 +400,7 @@
     <string name="widget_bg_preview">Vorschau</string>
     <string name="widget_bg_pick_color">Farbe auswählen</string>
     <string name="common_close">Schließen</string>
-    <string name="today_history">Aufzeichnungen</string>
+    <string name="today_history">Verlauf</string>
     <string name="today_hero_caption_start">Tracke ein Ziel, um zu starten</string>
     <string name="today_hero_caption_next_level">Noch %1$d%% bis zur nächsten Stufe</string>
     <string name="today_hero_caption_max">Tageshöchster Erfolg!</string>

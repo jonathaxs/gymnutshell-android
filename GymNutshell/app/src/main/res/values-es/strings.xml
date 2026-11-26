@@ -402,7 +402,7 @@
     <string name="widget_bg_preview">Vista previa</string>
     <string name="widget_bg_pick_color">Elegir un color</string>
     <string name="common_close">Cerrar</string>
-    <string name="today_history">Registros</string>
+    <string name="today_history">Historial</string>
     <string name="today_hero_caption_start">Registra una meta para empezar</string>
     <string name="today_hero_caption_next_level">Faltan %1$d%% para el siguiente nivel</string>
     <string name="today_hero_caption_max">¡Logro máximo del día!</string>

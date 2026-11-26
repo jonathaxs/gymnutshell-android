@@ -288,7 +288,7 @@ private fun TodayPortrait(
                 )
             }
 
-            // Botões de página: Ajustes, Registros, Conquistas e troca lista/grade
+            // Botões de página: Ajustes, Histórico, Conquistas e troca lista/grade
             TodayPageButtons(
                 goalsViewMode = state.goalsViewMode,
                 accent = accent,
@@ -594,7 +594,7 @@ private fun TodayHeroCaption(
 
 /**
  * Botões de página da Today, todos redondos e só com ícone, na mesma ordem da coluna do iPad:
- * Ajustes, Registros, Conquistas e troca lista/grade. Porte do TodayPageButtons do iOS.
+ * Ajustes, Histórico, Conquistas e troca lista/grade. Porte do TodayPageButtons do iOS.
  */
 @Composable
 private fun TodayPageButtons(
@@ -1645,7 +1645,7 @@ private fun WideArrangedLayout(
 }
 
 /**
- * Coluna de vidro com Ajustes, Registros, Conquistas e troca lista/grade, na vertical — porte do TodaySideRail
+ * Coluna de vidro com Ajustes, Histórico, Conquistas e troca lista/grade, na vertical — porte do TodaySideRail
  * (iOS, iPad deitado), no estilo da barra vertical do iPhone Duo.
  */
 @Composable
