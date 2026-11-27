@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Nutshell</string>
+    <string name="wear_goal_workout">Krachttraining</string>
+    <string name="wear_goal_cardio">Cardio</string>
+    <string name="wear_goal_sleep">Slaap</string>
+    <string name="wear_goal_water">Water</string>
+    <string name="wear_goal_protein">Eiwitten</string>
+    <string name="wear_goal_carbs">Koolhydraten</string>
+    <string name="wear_goal_good_fat">Goede vetten</string>
+    <string name="wear_goal_fiber">Vezels</string>
+    <string name="wear_goal_creatine">Creatine</string>
+    <string name="rest_day">Rustdag</string>
+    <string name="cd_increase">Verhoog %1$s</string>
+    <string name="cd_decrease">Verlaag %1$s</string>
+    <string name="cd_rest_day">Schakel rustdag in of uit voor %1$s</string>
+    <string name="wear_stats_tiers">Niveaus</string>
+    <string name="wear_stats_activity">Activiteit</string>
+    <string name="wear_stats_recent">Afgelopen 7 dagen</string>
+    <string name="wear_stats_syncing">Open Gym Nutshell op je telefoon om te synchroniseren.</string>
+    <string name="wear_notif_empty">Nog geen meldingen.</string>
+    <string name="wear_notif_today">Vandaag</string>
+    <string name="wear_notif_yesterday">Gisteren</string>
+    <string name="wear_notif_delete">Verwijder</string>
+    <string name="today_checkin_pending">Open</string>
+    <string name="today_checkin_done">Gereed</string>
+    <string name="a11y_checkin_hint_mark_done">Tik om als klaar te markeren.</string>
+    <string name="a11y_checkin_hint_mark_pending">Tik om als open te markeren.</string>
+    <plurals name="wear_stats_days_format">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagen</item>
+    </plurals>
+</resources>

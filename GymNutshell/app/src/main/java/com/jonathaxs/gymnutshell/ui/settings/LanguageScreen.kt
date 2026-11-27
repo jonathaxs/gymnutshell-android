@@ -65,5 +65,12 @@ private fun languageLabel(tag: String): String = when (tag) {
     "ja" -> "日本語"
     "ko" -> "한국어"
     "tr" -> "Türkçe"
+    "pt-PT" -> "Português (Portugal)"
+    "pl" -> "Polski"
+    "nl" -> "Nederlands"
+    "sv" -> "Svenska"
+    "da" -> "Dansk"
+    "nb" -> "Norsk bokmål"
+    "ro" -> "Română"
     else -> stringResource(R.string.language_system_default)
 }

@@ -471,8 +471,9 @@ private fun CategoryPopover(
 }
 
 /**
- * Posicionador do balão: abre abaixo do botão da categoria se houver espaço;
- * se faltar espaço na parte inferior da tela, abre acima. Centraliza no eixo X travando na tela.
+ * Posicionador do balão: abre abaixo do botão da categoria se houver espaço; senão acima, se couber;
+ * senão à direita, se sobrar largura (tablet ou dobrável deitado, como o iOS); senão no lado vertical
+ * com mais espaço. Embaixo/em cima centraliza no eixo X travando na tela.
  */
 class CategoryPopoverPositionProvider(
     private val marginDp: Dp = 8.dp,
@@ -487,15 +488,25 @@ class CategoryPopoverPositionProvider(
         val marginPx = with(density) { marginDp.roundToPx() }
         val screenPaddingPx = with(density) { 16.dp.roundToPx() }
 
+        val spaceBelow = windowSize.height - anchorBounds.bottom - marginPx
+        val spaceAbove = anchorBounds.top - marginPx
+        val fitsBelow = spaceBelow >= popupContentSize.height + screenPaddingPx
+        val fitsAbove = spaceAbove >= popupContentSize.height + screenPaddingPx
+
+        // Sem altura em cima nem embaixo: abre à direita do elemento, centralizado nele na vertical.
+        val spaceRight = windowSize.width - anchorBounds.right - marginPx - screenPaddingPx
+        if (!fitsBelow && !fitsAbove && spaceRight >= popupContentSize.width) {
+            val idealY = anchorBounds.top + (anchorBounds.height - popupContentSize.height) / 2
+            val maxY = (windowSize.height - popupContentSize.height - screenPaddingPx).coerceAtLeast(screenPaddingPx)
+            return IntOffset(anchorBounds.right + marginPx, idealY.coerceIn(screenPaddingPx, maxY))
+        }
+
         // Centralização horizontal com o botão da categoria, travado nas bordas da tela
         val idealX = anchorBounds.left + (anchorBounds.width - popupContentSize.width) / 2
         val maxX = (windowSize.width - popupContentSize.width - screenPaddingPx).coerceAtLeast(screenPaddingPx)
         val x = idealX.coerceIn(screenPaddingPx, maxX)
 
         // Eixo vertical: prefere abaixo; se não couber abaixo e houver mais espaço acima, abre acima
-        val spaceBelow = windowSize.height - anchorBounds.bottom - marginPx
-        val spaceAbove = anchorBounds.top - marginPx
-
         val y = if (spaceBelow >= popupContentSize.height || spaceBelow >= spaceAbove) {
             val idealY = anchorBounds.bottom + marginPx
             idealY.coerceAtMost(windowSize.height - popupContentSize.height - screenPaddingPx)

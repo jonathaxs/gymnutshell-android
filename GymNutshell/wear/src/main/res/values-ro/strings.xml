@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Nutshell</string>
+    <string name="wear_goal_workout">Antrenament forță</string>
+    <string name="wear_goal_cardio">Cardio</string>
+    <string name="wear_goal_sleep">Somn</string>
+    <string name="wear_goal_water">Apă</string>
+    <string name="wear_goal_protein">Proteine</string>
+    <string name="wear_goal_carbs">Carbohidrați</string>
+    <string name="wear_goal_good_fat">Grăsimi bune</string>
+    <string name="wear_goal_fiber">Fibre</string>
+    <string name="wear_goal_creatine">Creatină</string>
+    <string name="rest_day">Zi de odihnă</string>
+    <string name="cd_increase">Crește %1$s</string>
+    <string name="cd_decrease">Scade %1$s</string>
+    <string name="cd_rest_day">Comută ziua de odihnă pentru %1$s</string>
+    <string name="wear_stats_tiers">Niveluri</string>
+    <string name="wear_stats_activity">Activitate</string>
+    <string name="wear_stats_recent">Ultimele 7 zile</string>
+    <string name="wear_stats_syncing">Deschide Gym Nutshell pe telefon pentru a sincroniza.</string>
+    <string name="wear_notif_empty">Nicio notificare încă.</string>
+    <string name="wear_notif_today">Azi</string>
+    <string name="wear_notif_yesterday">Ieri</string>
+    <string name="wear_notif_delete">Șterge</string>
+    <string name="today_checkin_pending">În așteptare</string>
+    <string name="today_checkin_done">Gata</string>
+    <string name="a11y_checkin_hint_mark_done">Apasă pentru a marca drept gata.</string>
+    <string name="a11y_checkin_hint_mark_pending">Apasă pentru a marca drept în așteptare.</string>
+    <plurals name="wear_stats_days_format">
+        <item quantity="one">%1$d zi</item>
+        <item quantity="few">%1$d zile</item>
+        <item quantity="other">%1$d de zile</item>
+    </plurals>
+</resources>

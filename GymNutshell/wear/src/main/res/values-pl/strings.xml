@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Nutshell</string>
+    <string name="wear_goal_workout">Trening siłowy</string>
+    <string name="wear_goal_cardio">Cardio</string>
+    <string name="wear_goal_sleep">Sen</string>
+    <string name="wear_goal_water">Woda</string>
+    <string name="wear_goal_protein">Białko</string>
+    <string name="wear_goal_carbs">Węglowodany</string>
+    <string name="wear_goal_good_fat">Zdrowe tłuszcze</string>
+    <string name="wear_goal_fiber">Błonnik</string>
+    <string name="wear_goal_creatine">Kreatyna</string>
+    <string name="rest_day">Dzień wolny</string>
+    <string name="cd_increase">Zwiększ %1$s</string>
+    <string name="cd_decrease">Zmniejsz %1$s</string>
+    <string name="cd_rest_day">Przełącz dzień wolny dla: %1$s</string>
+    <string name="wear_stats_tiers">Poziomy</string>
+    <string name="wear_stats_activity">Aktywność</string>
+    <string name="wear_stats_recent">Ostatnie 7 dni</string>
+    <string name="wear_stats_syncing">Otwórz Gym Nutshell na telefonie, aby zsynchronizować.</string>
+    <string name="wear_notif_empty">Jeszcze brak powiadomień.</string>
+    <string name="wear_notif_today">Dzisiaj</string>
+    <string name="wear_notif_yesterday">Wczoraj</string>
+    <string name="wear_notif_delete">Usuń</string>
+    <string name="today_checkin_pending">Oczekuje</string>
+    <string name="today_checkin_done">Gotowe</string>
+    <string name="a11y_checkin_hint_mark_done">Stuknij, aby oznaczyć jako gotowe.</string>
+    <string name="a11y_checkin_hint_mark_pending">Stuknij, aby oznaczyć jako oczekujące.</string>
+    <plurals name="wear_stats_days_format">
+        <item quantity="one">%1$d dzień</item>
+        <item quantity="few">%1$d dni</item>
+        <item quantity="many">%1$d dni</item>
+        <item quantity="other">%1$d dni</item>
+    </plurals>
+</resources>

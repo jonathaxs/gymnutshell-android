@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Nutshell</string>
+    <string name="wear_goal_workout">Styrketrening</string>
+    <string name="wear_goal_cardio">Kondisjon</string>
+    <string name="wear_goal_sleep">Søvn</string>
+    <string name="wear_goal_water">Vann</string>
+    <string name="wear_goal_protein">Protein</string>
+    <string name="wear_goal_carbs">Karbohydrater</string>
+    <string name="wear_goal_good_fat">Sunt fett</string>
+    <string name="wear_goal_fiber">Fiber</string>
+    <string name="wear_goal_creatine">Kreatin</string>
+    <string name="rest_day">Hviledag</string>
+    <string name="cd_increase">Øk %1$s</string>
+    <string name="cd_decrease">Reduser %1$s</string>
+    <string name="cd_rest_day">Slå hviledag av eller på for %1$s</string>
+    <string name="wear_stats_tiers">Nivåer</string>
+    <string name="wear_stats_activity">Aktivitet</string>
+    <string name="wear_stats_recent">Siste 7 dager</string>
+    <string name="wear_stats_syncing">Åpne Gym Nutshell på telefonen for å synkronisere.</string>
+    <string name="wear_notif_empty">Ingen varslinger ennå.</string>
+    <string name="wear_notif_today">I dag</string>
+    <string name="wear_notif_yesterday">I går</string>
+    <string name="wear_notif_delete">Slett</string>
+    <string name="today_checkin_pending">Venter</string>
+    <string name="today_checkin_done">Ferdig</string>
+    <string name="a11y_checkin_hint_mark_done">Trykk for å markere som fullført.</string>
+    <string name="a11y_checkin_hint_mark_pending">Trykk for å markere som venter.</string>
+    <plurals name="wear_stats_days_format">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dager</item>
+    </plurals>
+</resources>

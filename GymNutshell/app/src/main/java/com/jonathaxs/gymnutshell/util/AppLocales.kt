@@ -20,7 +20,8 @@ import java.util.Locale
 object AppLocales {
 
     /** Opções na ordem do seletor. "" = seguir o idioma do sistema. */
-    val OPTIONS = listOf("", "en", "en-GB", "pt-BR", "es", "fr", "de", "it", "zh-Hans", "ja", "ko", "tr")
+    val OPTIONS = listOf("", "en", "en-GB", "pt-BR", "es", "fr", "de", "it", "zh-Hans", "ja", "ko", "tr",
+        "pt-PT", "pl", "nl", "sv", "da", "nb", "ro")
 
     private const val PREFS = "app_locale"
     private const val KEY_TAG = "language_tag"
